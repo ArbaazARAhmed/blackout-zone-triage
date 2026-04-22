@@ -1,0 +1,25 @@
+name: blackout_zone_triage
+description: "A local-first medical triage application using Gemma AI."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # CRITICAL: This allows the 2.1GB model to be bundled in the APK
+  assets:
+    - assets/gemma4.task
